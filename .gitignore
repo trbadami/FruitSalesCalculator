@@ -1,0 +1,26 @@
+## Build results
+bin/
+obj/
+
+## Visual Studio
+.vs/
+.vscode/
+*.sln.DotSettings
+*.user
+*.suo
+
+## IDE
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
+
+## Test Results
+TestResults/
+*.trx
+*.coverage
+
+## Dependencies
+packages/
+node_modules/
